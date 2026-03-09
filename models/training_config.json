@@ -1,0 +1,17 @@
+{
+  "data_dir": "C:\\Users\\lenovo\\Desktop\\Early-Crop-Disease-Detection-System\\data\\raw",
+  "output_dir": "C:\\Users\\lenovo\\Desktop\\Early-Crop-Disease-Detection-System\\models",
+  "image_size": 224,
+  "batch_size": 32,
+  "validation_split": 0.15,
+  "test_split": 0.1,
+  "feature_extraction_epochs": 8,
+  "fine_tune_epochs": 6,
+  "fine_tune_at": 180,
+  "learning_rate": 0.001,
+  "fine_tune_learning_rate": 1e-05,
+  "dropout_rate": 0.35,
+  "dense_units": 256,
+  "label_smoothing": 0.1,
+  "seed": 42
+}

@@ -1,41 +1,96 @@
-from pathlib import Path
 import argparse
+import json
+from pathlib import Path
 
 import numpy as np
 import tensorflow as tf
 
+from model import load_trained_model
 
-def _load_class_names(data_dir: str = "data/raw") -> list[str]:
+
+PROJECT_ROOT = Path(__file__).resolve().parent.parent
+DEFAULT_DATA_DIR = PROJECT_ROOT / "data" / "raw"
+DEFAULT_MODELS_DIR = PROJECT_ROOT / "models"
+DEFAULT_IMAGE_SIZE = (224, 224)
+
+
+def _load_class_names(models_dir: str | Path = DEFAULT_MODELS_DIR, data_dir: str | Path = DEFAULT_DATA_DIR) -> list[str]:
+	models_path = Path(models_dir)
+	class_names_path = models_path / "class_names.json"
+	if class_names_path.exists():
+		with class_names_path.open("r", encoding="utf-8") as file:
+			return json.load(file)
+
 	data_path = Path(data_dir)
+	if not data_path.is_absolute():
+		data_path = PROJECT_ROOT / data_path
 	return sorted([folder.name for folder in data_path.iterdir() if folder.is_dir()])
 
 
-def predict_image(image_path: str) -> tuple[str, float]:
-	"""Load model and predict crop disease class for a single image."""
-	model = tf.keras.models.load_model("models/best_model.keras")
-	class_names = _load_class_names("data/raw")
-
-	image = tf.keras.utils.load_img(image_path, target_size=(224, 224))
+def _prepare_image(image_path: Path, image_size: tuple[int, int]) -> np.ndarray:
+	image = tf.keras.utils.load_img(image_path, target_size=image_size)
 	image_array = tf.keras.utils.img_to_array(image)
-	image_array = image_array / 255.0
-	image_batch = np.expand_dims(image_array, axis=0)
+	return np.expand_dims(image_array, axis=0)
+
+
+def predict_image(
+	image_path: str | Path,
+	model: tf.keras.Model,
+	class_names: list[str],
+	top_k: int = 3,
+	image_size: tuple[int, int] = DEFAULT_IMAGE_SIZE,
+) -> list[tuple[str, float]]:
+	"""Predict the most likely classes for a single crop leaf image."""
+	image_path = Path(image_path)
+	if not image_path.exists():
+		raise FileNotFoundError(f"Image file not found: {image_path}")
+
+	num_outputs = int(model.output_shape[-1])
+	if len(class_names) != num_outputs:
+		raise ValueError(
+			f"Saved class names ({len(class_names)}) do not match model outputs ({num_outputs})"
+		)
+
+	image_batch = _prepare_image(image_path, image_size)
 
 	predictions = model.predict(image_batch, verbose=0)
-	predicted_index = int(np.argmax(predictions[0]))
-	confidence = float(predictions[0][predicted_index])
-	predicted_class = class_names[predicted_index]
+	top_indices = np.argsort(predictions[0])[::-1][: min(top_k, len(class_names))]
+	top_predictions = [
+		(class_names[int(index)], float(predictions[0][int(index)]))
+		for index in top_indices
+	]
 
-	print(f"Predicted class: {predicted_class}")
-	print(f"Prediction confidence: {confidence:.4f}")
-
-	return predicted_class, confidence
+	return top_predictions
 
 
 def main() -> None:
 	parser = argparse.ArgumentParser(description="Predict crop disease from an image.")
-	parser.add_argument("image_path", help="Path to the input image file")
+	parser.add_argument("image_paths", nargs="+", help="One or more input image paths")
+	parser.add_argument("--model-path", default=str(DEFAULT_MODELS_DIR / "best_model.keras"))
+	parser.add_argument("--models-dir", default=str(DEFAULT_MODELS_DIR))
+	parser.add_argument("--top-k", type=int, default=3)
+	parser.add_argument("--image-size", type=int, default=224)
 	args = parser.parse_args()
-	predict_image(args.image_path)
+
+	model_path = Path(args.model_path)
+	if not model_path.exists():
+		raise FileNotFoundError(f"Model file not found: {model_path}")
+
+	model = load_trained_model(str(model_path), compile_model=False)
+	class_names = _load_class_names(models_dir=args.models_dir)
+
+	for image_path in args.image_paths:
+		predictions = predict_image(
+			image_path=image_path,
+			model=model,
+			class_names=class_names,
+			top_k=args.top_k,
+			image_size=(args.image_size, args.image_size),
+		)
+		print(f"Predictions for {image_path}:")
+		for rank, (class_name, probability) in enumerate(predictions, start=1):
+			print(f"{rank}. {class_name}: {probability:.4f}")
+		print()
 
 
 if __name__ == "__main__":
