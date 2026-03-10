@@ -5,6 +5,7 @@ from pathlib import Path
 import numpy as np
 import tensorflow as tf
 
+from disease_info import get_disease_recommendation
 from model import load_trained_model
 
 
@@ -63,6 +64,18 @@ def predict_image(
 	return top_predictions
 
 
+def _print_prediction_details(image_path: str | Path, class_name: str, probability: float) -> None:
+	recommendation = get_disease_recommendation(class_name)
+	print(f"Results for {image_path}")
+	print(f"Disease Name: {recommendation.disease_name}")
+	print(f"Confidence: {probability:.2%}")
+	print(f"Symptoms: {recommendation.symptoms}")
+	print(f"Treatment: {recommendation.treatment}")
+	print(f"Prevention: {recommendation.prevention}")
+	print(f"Recommended Pesticide: {recommendation.recommended_pesticide}")
+	print()
+
+
 def main() -> None:
 	parser = argparse.ArgumentParser(description="Predict crop disease from an image.")
 	parser.add_argument("image_paths", nargs="+", help="One or more input image paths")
@@ -87,10 +100,14 @@ def main() -> None:
 			top_k=args.top_k,
 			image_size=(args.image_size, args.image_size),
 		)
-		print(f"Predictions for {image_path}:")
-		for rank, (class_name, probability) in enumerate(predictions, start=1):
-			print(f"{rank}. {class_name}: {probability:.4f}")
-		print()
+		top_class_name, top_probability = predictions[0]
+		_print_prediction_details(image_path, top_class_name, top_probability)
+
+		if len(predictions) > 1:
+			print("Other likely classes:")
+			for rank, (class_name, probability) in enumerate(predictions[1:], start=2):
+				print(f"{rank}. {class_name}: {probability:.4f}")
+			print()
 
 
 if __name__ == "__main__":

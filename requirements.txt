@@ -1,5 +1,5 @@
-tensorflow>=2.13
-numpy>=1.24
-matplotlib
-scikit-learn
-pillow
+tensorflow==2.21.0
+numpy==2.4.2
+matplotlib==3.10.8
+scikit-learn==1.8.0
+pillow==12.1.1

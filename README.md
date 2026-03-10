@@ -23,8 +23,22 @@ Early-Crop-Disease-Detection-System/
    pip install -r requirements.txt
    ```
 
+   The current workspace is verified with Python 3.13 and TensorFlow 2.21.0.
+
 2. Run training script:
 
    ```bash
    python src/train.py
    ```
+
+3. Run prediction with disease recommendations:
+
+   ```bash
+   python src/predict.py test_images/sample.jpg
+   ```
+
+   The prediction script prints the top disease name, confidence, symptoms, treatment, prevention, and recommended pesticide.
+
+## Recommendation Data
+
+The disease recommendation content is stored in [src/disease_info.json](src/disease_info.json) so you can update symptoms, treatment, prevention, and pesticide guidance without editing Python code.

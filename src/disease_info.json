@@ -1,0 +1,107 @@
+{
+  "Pepper__bell___Bacterial_spot": {
+    "disease_name": "Bell Pepper Bacterial Spot",
+    "symptoms": "Small water-soaked spots on leaves and fruit that enlarge and turn dark brown.",
+    "treatment": "Remove heavily infected leaves and avoid overhead irrigation to reduce spread.",
+    "prevention": "Use certified disease-free seed, rotate crops, and sanitize garden tools regularly.",
+    "recommended_pesticide": "Copper hydroxide spray"
+  },
+  "Pepper__bell___healthy": {
+    "disease_name": "Bell Pepper Healthy",
+    "symptoms": "No visible disease symptoms detected.",
+    "treatment": "No treatment required. Continue standard crop care and monitoring.",
+    "prevention": "Maintain balanced nutrition, good airflow, and regular field inspection.",
+    "recommended_pesticide": "Not required"
+  },
+  "Potato___Early_blight": {
+    "disease_name": "Potato Early Blight",
+    "symptoms": "Brown target-like lesions on older leaves with yellowing around the spots.",
+    "treatment": "Remove infected foliage and apply fungicide early when symptoms first appear.",
+    "prevention": "Rotate crops, avoid plant stress, and keep foliage dry when possible.",
+    "recommended_pesticide": "Chlorothalonil fungicide"
+  },
+  "Potato___healthy": {
+    "disease_name": "Potato Healthy",
+    "symptoms": "No visible disease symptoms detected.",
+    "treatment": "No treatment required. Maintain routine watering and nutrient management.",
+    "prevention": "Use clean seed tubers, rotate crops, and monitor fields frequently.",
+    "recommended_pesticide": "Not required"
+  },
+  "Potato___Late_blight": {
+    "disease_name": "Potato Late Blight",
+    "symptoms": "Large dark lesions with pale green edges and possible white growth under humid conditions.",
+    "treatment": "Destroy infected plants quickly and apply protective fungicides immediately.",
+    "prevention": "Plant resistant varieties, reduce leaf wetness, and avoid dense canopy conditions.",
+    "recommended_pesticide": "Mancozeb fungicide"
+  },
+  "Tomato__Target_Spot": {
+    "disease_name": "Tomato Target Spot",
+    "symptoms": "Circular brown spots with concentric rings on leaves, stems, or fruit.",
+    "treatment": "Prune infected leaves and begin a fungicide program to limit progression.",
+    "prevention": "Improve air circulation, space plants properly, and avoid overhead watering.",
+    "recommended_pesticide": "Azoxystrobin fungicide"
+  },
+  "Tomato__Tomato_mosaic_virus": {
+    "disease_name": "Tomato Mosaic Virus",
+    "symptoms": "Mottled light and dark green leaves, distortion, and stunted plant growth.",
+    "treatment": "There is no cure. Remove infected plants and control mechanical transmission.",
+    "prevention": "Disinfect tools, avoid handling plants after tobacco use, and use resistant varieties.",
+    "recommended_pesticide": "No chemical pesticide is effective"
+  },
+  "Tomato__Tomato_YellowLeaf__Curl_Virus": {
+    "disease_name": "Tomato Yellow Leaf Curl Virus",
+    "symptoms": "Upward curling leaves, yellowing, shortened internodes, and severe stunting.",
+    "treatment": "Remove infected plants and manage whitefly populations aggressively.",
+    "prevention": "Use insect-proof nursery practices, reflective mulch, and resistant cultivars.",
+    "recommended_pesticide": "Imidacloprid for whitefly control"
+  },
+  "Tomato_Bacterial_spot": {
+    "disease_name": "Tomato Bacterial Spot",
+    "symptoms": "Small dark leaf spots that may develop yellow halos and fruit scabbing.",
+    "treatment": "Remove infected plant material and use copper-based sprays to suppress spread.",
+    "prevention": "Use clean seed, avoid working in wet fields, and rotate out of solanaceous crops.",
+    "recommended_pesticide": "Copper oxychloride spray"
+  },
+  "Tomato_Early_blight": {
+    "disease_name": "Tomato Early Blight",
+    "symptoms": "Dark brown leaf spots with concentric rings, often starting on lower leaves.",
+    "treatment": "Remove infected leaves and apply fungicide before severe defoliation occurs.",
+    "prevention": "Mulch soil, rotate crops, and water at the base of the plant.",
+    "recommended_pesticide": "Chlorothalonil fungicide"
+  },
+  "Tomato_healthy": {
+    "disease_name": "Tomato Healthy",
+    "symptoms": "No visible disease symptoms detected.",
+    "treatment": "No treatment required. Keep following standard tomato crop care.",
+    "prevention": "Maintain sanitation, balanced fertilization, and regular scouting.",
+    "recommended_pesticide": "Not required"
+  },
+  "Tomato_Late_blight": {
+    "disease_name": "Tomato Late Blight",
+    "symptoms": "Greasy dark lesions on leaves and stems with rapid tissue collapse in wet weather.",
+    "treatment": "Remove infected plants immediately and apply a protective fungicide program.",
+    "prevention": "Ensure good airflow, avoid prolonged leaf wetness, and monitor humidity closely.",
+    "recommended_pesticide": "Mancozeb fungicide"
+  },
+  "Tomato_Leaf_Mold": {
+    "disease_name": "Tomato Leaf Mold",
+    "symptoms": "Yellow patches on upper leaf surfaces with olive-green mold underneath.",
+    "treatment": "Remove infected leaves and lower humidity around the crop.",
+    "prevention": "Ventilate greenhouses well, avoid overcrowding, and water early in the day.",
+    "recommended_pesticide": "Copper-based fungicide"
+  },
+  "Tomato_Septoria_leaf_spot": {
+    "disease_name": "Tomato Septoria Leaf Spot",
+    "symptoms": "Numerous small circular spots with gray centers and dark margins on leaves.",
+    "treatment": "Remove affected leaves and protect new growth with fungicide applications.",
+    "prevention": "Rotate crops, mulch soil to reduce splash, and avoid overhead irrigation.",
+    "recommended_pesticide": "Mancozeb fungicide"
+  },
+  "Tomato_Spider_mites_Two_spotted_spider_mite": {
+    "disease_name": "Tomato Two-Spotted Spider Mite",
+    "symptoms": "Fine webbing, stippled leaves, yellowing, and reduced plant vigor.",
+    "treatment": "Wash leaves, remove heavily infested parts, and manage mite populations promptly.",
+    "prevention": "Reduce dusty conditions, maintain field hygiene, and inspect leaf undersides often.",
+    "recommended_pesticide": "Abamectin miticide"
+  }
+}
