@@ -47,6 +47,12 @@ Early-Crop-Disease-Detection-System/
 
    The app includes a language switcher at the top with English and Hausa interface text.
 
+## Streamlit Community Cloud Deployment
+
+If you deploy this app on Streamlit Community Cloud, set the app's Python version to 3.12 or 3.13 in Advanced settings.
+
+TensorFlow 2.21.0 does not provide wheels for Python 3.14, so Community Cloud builds will fail if the app is configured to use Python 3.14. The dependency set in [requirements.txt](requirements.txt) also expects a Streamlit release that supports Protobuf 6, which is required by TensorFlow 2.21.0.
+
 ## Recommendation Data
 
 The disease recommendation content is stored in [src/disease_info.json](src/disease_info.json) so you can update symptoms, treatment, prevention, and pesticide guidance without editing Python code.
