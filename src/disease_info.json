@@ -4,104 +4,239 @@
     "symptoms": "Small water-soaked spots on leaves and fruit that enlarge and turn dark brown.",
     "treatment": "Remove heavily infected leaves and avoid overhead irrigation to reduce spread.",
     "prevention": "Use certified disease-free seed, rotate crops, and sanitize garden tools regularly.",
-    "recommended_pesticide": "Copper hydroxide spray"
+    "recommended_pesticide": "Copper hydroxide spray",
+    "translations": {
+      "Hausa": {
+        "disease_name": "Tabon kwayoyin cuta na tattasai barkono",
+        "symptoms": "Ana ganin kananan tabo masu kama da ruwa a ganye da 'ya'ya, sannan su kara girma su koma ruwan kasa mai duhu.",
+        "treatment": "A cire ganyen da suka kamu sosai kuma a guji ban ruwa daga sama domin rage yaduwa.",
+        "prevention": "A yi amfani da ingantaccen iri mara cuta, a rika sauya amfanin gona, sannan a tsaftace kayan aiki akai-akai.",
+        "recommended_pesticide": "Feshin copper hydroxide"
+      }
+    }
   },
   "Pepper__bell___healthy": {
     "disease_name": "Bell Pepper Healthy",
     "symptoms": "No visible disease symptoms detected.",
     "treatment": "No treatment required. Continue standard crop care and monitoring.",
     "prevention": "Maintain balanced nutrition, good airflow, and regular field inspection.",
-    "recommended_pesticide": "Not required"
+    "recommended_pesticide": "Not required",
+    "translations": {
+      "Hausa": {
+        "disease_name": "Tattasai barkono lafiyayye",
+        "symptoms": "Ba a gano wata alamar cuta a bayyane ba.",
+        "treatment": "Ba a bukatar magani. A ci gaba da kulawar gona ta yau da kullum da sa ido.",
+        "prevention": "A kiyaye daidaitaccen taki, shigar iska mai kyau, da duba gona akai-akai.",
+        "recommended_pesticide": "Ba a bukata"
+      }
+    }
   },
   "Potato___Early_blight": {
     "disease_name": "Potato Early Blight",
     "symptoms": "Brown target-like lesions on older leaves with yellowing around the spots.",
     "treatment": "Remove infected foliage and apply fungicide early when symptoms first appear.",
     "prevention": "Rotate crops, avoid plant stress, and keep foliage dry when possible.",
-    "recommended_pesticide": "Chlorothalonil fungicide"
+    "recommended_pesticide": "Chlorothalonil fungicide",
+    "translations": {
+      "Hausa": {
+        "disease_name": "Cutar tabon farko ta dankali",
+        "symptoms": "Akan ga tabo ruwan kasa masu kama da zobe a tsofaffin ganye tare da rawaya a gefensu.",
+        "treatment": "A cire ganyen da suka kamu sannan a fara amfani da maganin fungus da wuri idan alamun suka fara bayyana.",
+        "prevention": "A rika sauya amfanin gona, a guji damuwar shuka, kuma a kiyaye ganye su kasance busassu idan zai yiwu.",
+        "recommended_pesticide": "Maganin fungus na chlorothalonil"
+      }
+    }
   },
   "Potato___healthy": {
     "disease_name": "Potato Healthy",
     "symptoms": "No visible disease symptoms detected.",
     "treatment": "No treatment required. Maintain routine watering and nutrient management.",
     "prevention": "Use clean seed tubers, rotate crops, and monitor fields frequently.",
-    "recommended_pesticide": "Not required"
+    "recommended_pesticide": "Not required",
+    "translations": {
+      "Hausa": {
+        "disease_name": "Dankali lafiyayye",
+        "symptoms": "Ba a gano wata alamar cuta a bayyane ba.",
+        "treatment": "Ba a bukatar magani. A ci gaba da ban ruwa da kula da abincin shuka yadda ya kamata.",
+        "prevention": "A yi amfani da tubar iri mai tsafta, a rika sauya amfanin gona, sannan a duba gona akai-akai.",
+        "recommended_pesticide": "Ba a bukata"
+      }
+    }
   },
   "Potato___Late_blight": {
     "disease_name": "Potato Late Blight",
     "symptoms": "Large dark lesions with pale green edges and possible white growth under humid conditions.",
     "treatment": "Destroy infected plants quickly and apply protective fungicides immediately.",
     "prevention": "Plant resistant varieties, reduce leaf wetness, and avoid dense canopy conditions.",
-    "recommended_pesticide": "Mancozeb fungicide"
+    "recommended_pesticide": "Mancozeb fungicide",
+    "translations": {
+      "Hausa": {
+        "disease_name": "Cutar tabon baya ta dankali",
+        "symptoms": "Akan ga manyan tabo masu duhu da gefen kore mai haske, wani lokaci kuma farin mold ya fito idan danshi ya yi yawa.",
+        "treatment": "A lalata shuke-shuken da suka kamu da sauri sannan a yi feshi da maganin fungus mai kariya nan take.",
+        "prevention": "A shuka iri masu juriya, a rage jika ganye, kuma a guji cunkoson ganye mai yawa.",
+        "recommended_pesticide": "Maganin fungus na mancozeb"
+      }
+    }
   },
   "Tomato__Target_Spot": {
     "disease_name": "Tomato Target Spot",
     "symptoms": "Circular brown spots with concentric rings on leaves, stems, or fruit.",
     "treatment": "Prune infected leaves and begin a fungicide program to limit progression.",
     "prevention": "Improve air circulation, space plants properly, and avoid overhead watering.",
-    "recommended_pesticide": "Azoxystrobin fungicide"
+    "recommended_pesticide": "Azoxystrobin fungicide",
+    "translations": {
+      "Hausa": {
+        "disease_name": "Cutar tabon zobe ta tumatir",
+        "symptoms": "Akan ga tabo ruwan kasa masu siffar da'ira da zobe-zobe a ganye, kara, ko 'ya'ya.",
+        "treatment": "A yanke ganyen da suka kamu sannan a fara amfani da maganin fungus domin takaita yaduwarta.",
+        "prevention": "A kyautata zagayowar iska, a ba shuke-shuke tazara mai kyau, kuma a guji ban ruwa daga sama.",
+        "recommended_pesticide": "Maganin fungus na azoxystrobin"
+      }
+    }
   },
   "Tomato__Tomato_mosaic_virus": {
     "disease_name": "Tomato Mosaic Virus",
     "symptoms": "Mottled light and dark green leaves, distortion, and stunted plant growth.",
     "treatment": "There is no cure. Remove infected plants and control mechanical transmission.",
     "prevention": "Disinfect tools, avoid handling plants after tobacco use, and use resistant varieties.",
-    "recommended_pesticide": "No chemical pesticide is effective"
+    "recommended_pesticide": "No chemical pesticide is effective",
+    "translations": {
+      "Hausa": {
+        "disease_name": "Kwayar cutar mosaik ta tumatir",
+        "symptoms": "Ganye suna nuna gaurayen kore mai haske da mai duhu, su rikice, kuma girman shuka ya tsaya.",
+        "treatment": "Ba ta da magani kai tsaye. A cire shuke-shuken da suka kamu sannan a hana yada cutar ta hanyar taba-taba da kayan aiki.",
+        "prevention": "A rika kashe kwayoyin cuta a kayan aiki, a guji taba shuke-shuke bayan hulda da taba sigari, kuma a yi amfani da iri masu juriya.",
+        "recommended_pesticide": "Babu maganin feshi na sinadari mai tasiri"
+      }
+    }
   },
   "Tomato__Tomato_YellowLeaf__Curl_Virus": {
     "disease_name": "Tomato Yellow Leaf Curl Virus",
     "symptoms": "Upward curling leaves, yellowing, shortened internodes, and severe stunting.",
     "treatment": "Remove infected plants and manage whitefly populations aggressively.",
     "prevention": "Use insect-proof nursery practices, reflective mulch, and resistant cultivars.",
-    "recommended_pesticide": "Imidacloprid for whitefly control"
+    "recommended_pesticide": "Imidacloprid for whitefly control",
+    "translations": {
+      "Hausa": {
+        "disease_name": "Kwayar cutar lankwasar ganyen rawaya ta tumatir",
+        "symptoms": "Ganye suna lankwasawa sama, suna yin rawaya, tazarar tsakanin rassan tana raguwa, kuma shuka tana takaita sosai.",
+        "treatment": "A cire shuke-shuken da suka kamu sannan a yaki farin kwari da karfi.",
+        "prevention": "A yi amfani da tsarin gandun shuka mai kariya daga kwari, a yi amfani da ciyawar roba mai haske, kuma a zabi iri masu juriya.",
+        "recommended_pesticide": "Imidacloprid domin sarrafa farin kwari"
+      }
+    }
   },
   "Tomato_Bacterial_spot": {
     "disease_name": "Tomato Bacterial Spot",
     "symptoms": "Small dark leaf spots that may develop yellow halos and fruit scabbing.",
     "treatment": "Remove infected plant material and use copper-based sprays to suppress spread.",
     "prevention": "Use clean seed, avoid working in wet fields, and rotate out of solanaceous crops.",
-    "recommended_pesticide": "Copper oxychloride spray"
+    "recommended_pesticide": "Copper oxychloride spray",
+    "translations": {
+      "Hausa": {
+        "disease_name": "Tabon kwayoyin cuta na tumatir",
+        "symptoms": "Akan ga kananan tabo masu duhu a ganye, wani lokaci su yi da'irar rawaya kuma 'ya'ya su yi kauri mai kaushi.",
+        "treatment": "A cire sassan shuka da suka kamu sannan a yi feshi mai dauke da copper domin rage yaduwa.",
+        "prevention": "A yi amfani da iri mai tsafta, a guji aiki a gona mai jika, sannan a rika sauya amfanin dangin tumatir.",
+        "recommended_pesticide": "Feshin copper oxychloride"
+      }
+    }
   },
   "Tomato_Early_blight": {
     "disease_name": "Tomato Early Blight",
     "symptoms": "Dark brown leaf spots with concentric rings, often starting on lower leaves.",
     "treatment": "Remove infected leaves and apply fungicide before severe defoliation occurs.",
     "prevention": "Mulch soil, rotate crops, and water at the base of the plant.",
-    "recommended_pesticide": "Chlorothalonil fungicide"
+    "recommended_pesticide": "Chlorothalonil fungicide",
+    "translations": {
+      "Hausa": {
+        "disease_name": "Cutar tabon farko ta tumatir",
+        "symptoms": "Akan ga tabo ruwan kasa mai duhu masu zobe-zobe, yawanci suna farawa daga kasan ganye.",
+        "treatment": "A cire ganyen da suka kamu sannan a yi amfani da maganin fungus kafin ganye su yawaita faduwa.",
+        "prevention": "A yi ciyawa ko shimfidar kasa, a sauya amfanin gona, sannan a yi ban ruwa a gindin shuka.",
+        "recommended_pesticide": "Maganin fungus na chlorothalonil"
+      }
+    }
   },
   "Tomato_healthy": {
     "disease_name": "Tomato Healthy",
     "symptoms": "No visible disease symptoms detected.",
     "treatment": "No treatment required. Keep following standard tomato crop care.",
     "prevention": "Maintain sanitation, balanced fertilization, and regular scouting.",
-    "recommended_pesticide": "Not required"
+    "recommended_pesticide": "Not required",
+    "translations": {
+      "Hausa": {
+        "disease_name": "Tumatir lafiyayye",
+        "symptoms": "Ba a gano wata alamar cuta a bayyane ba.",
+        "treatment": "Ba a bukatar magani. A ci gaba da kulawar tumatir yadda aka saba.",
+        "prevention": "A kiyaye tsafta, daidaitaccen taki, da kuma duba gonar akai-akai.",
+        "recommended_pesticide": "Ba a bukata"
+      }
+    }
   },
   "Tomato_Late_blight": {
     "disease_name": "Tomato Late Blight",
     "symptoms": "Greasy dark lesions on leaves and stems with rapid tissue collapse in wet weather.",
     "treatment": "Remove infected plants immediately and apply a protective fungicide program.",
     "prevention": "Ensure good airflow, avoid prolonged leaf wetness, and monitor humidity closely.",
-    "recommended_pesticide": "Mancozeb fungicide"
+    "recommended_pesticide": "Mancozeb fungicide",
+    "translations": {
+      "Hausa": {
+        "disease_name": "Cutar tabon baya ta tumatir",
+        "symptoms": "Akan ga tabo masu duhu kamar mai a ganye da kara, sannan sassan shuka su lalace da sauri idan yanayi ya jike.",
+        "treatment": "A cire shuke-shuken da suka kamu nan take sannan a yi tsarin feshi da maganin fungus mai kariya.",
+        "prevention": "A tabbatar da zagayowar iska mai kyau, a guji dogon lokacin jika ganye, sannan a sa ido sosai kan danshi.",
+        "recommended_pesticide": "Maganin fungus na mancozeb"
+      }
+    }
   },
   "Tomato_Leaf_Mold": {
     "disease_name": "Tomato Leaf Mold",
     "symptoms": "Yellow patches on upper leaf surfaces with olive-green mold underneath.",
     "treatment": "Remove infected leaves and lower humidity around the crop.",
     "prevention": "Ventilate greenhouses well, avoid overcrowding, and water early in the day.",
-    "recommended_pesticide": "Copper-based fungicide"
+    "recommended_pesticide": "Copper-based fungicide",
+    "translations": {
+      "Hausa": {
+        "disease_name": "Tsatsar ganyen tumatir",
+        "symptoms": "Akan ga facin rawaya a saman ganye tare da kore mai duhu kamar mold a karkashinsa.",
+        "treatment": "A cire ganyen da suka kamu sannan a rage danshi a kewaye da amfanin gona.",
+        "prevention": "A samar da iska mai kyau a gidan noman greenhouse, a guji cunkoso, sannan a yi ban ruwa da sassafe.",
+        "recommended_pesticide": "Maganin fungus mai dauke da copper"
+      }
+    }
   },
   "Tomato_Septoria_leaf_spot": {
     "disease_name": "Tomato Septoria Leaf Spot",
     "symptoms": "Numerous small circular spots with gray centers and dark margins on leaves.",
     "treatment": "Remove affected leaves and protect new growth with fungicide applications.",
     "prevention": "Rotate crops, mulch soil to reduce splash, and avoid overhead irrigation.",
-    "recommended_pesticide": "Mancozeb fungicide"
+    "recommended_pesticide": "Mancozeb fungicide",
+    "translations": {
+      "Hausa": {
+        "disease_name": "Tabon ganyen septoria na tumatir",
+        "symptoms": "Akan ga kananan tabo masu yawa masu siffar da'ira da cibiyar toka da gefen duhu a ganye.",
+        "treatment": "A cire ganyen da suka shafa sannan a kare sabon tsiro da feshi na maganin fungus.",
+        "prevention": "A rika sauya amfanin gona, a shimfida kasa domin rage tsallewar ruwa, kuma a guji ban ruwa daga sama.",
+        "recommended_pesticide": "Maganin fungus na mancozeb"
+      }
+    }
   },
   "Tomato_Spider_mites_Two_spotted_spider_mite": {
     "disease_name": "Tomato Two-Spotted Spider Mite",
     "symptoms": "Fine webbing, stippled leaves, yellowing, and reduced plant vigor.",
     "treatment": "Wash leaves, remove heavily infested parts, and manage mite populations promptly.",
     "prevention": "Reduce dusty conditions, maintain field hygiene, and inspect leaf undersides often.",
-    "recommended_pesticide": "Abamectin miticide"
+    "recommended_pesticide": "Abamectin miticide",
+    "translations": {
+      "Hausa": {
+        "disease_name": "Kudan gizo masu tabo biyu na tumatir",
+        "symptoms": "Akan ga siraran zaren gizo, ganye masu dige-dige, rawaya, da raguwar karfin shuka.",
+        "treatment": "A wanke ganye, a cire sassan da suka yi kamuwa sosai, sannan a dauki matakin sarrafa kudan nan da wuri.",
+        "prevention": "A rage kura a muhalli, a kiyaye tsaftar gona, sannan a duba bayan ganye akai-akai.",
+        "recommended_pesticide": "Maganin kwari na abamectin"
+      }
+    }
   }
 }

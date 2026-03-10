@@ -39,6 +39,14 @@ Early-Crop-Disease-Detection-System/
 
    The prediction script prints the top disease name, confidence, symptoms, treatment, prevention, and recommended pesticide.
 
+4. Run the Streamlit app:
+
+   ```bash
+   streamlit run app.py
+   ```
+
+   The app includes a language switcher at the top with English and Hausa interface text.
+
 ## Recommendation Data
 
 The disease recommendation content is stored in [src/disease_info.json](src/disease_info.json) so you can update symptoms, treatment, prevention, and pesticide guidance without editing Python code.
